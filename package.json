@@ -1,0 +1,9 @@
+{
+  "name": "accessibility-cheatsheet",
+  "version": "1.2.0",
+  "description": "Practical approaches to Universal Design for making your website/webapp accessible to everyone",
+  "scripts": {
+    "deploy": ". ./.env && rsync -avz --delete --include '.htaccess' --exclude '.*' --exclude 'node_modules/' --exclude 'assets/' --exclude 'template/' --exclude 'package.json' --exclude 'todo.md' --exclude 'TODO.md' --exclude 'todos.md' --exclude 'TODOS.md'  --exclude 'AGENTS.md' --exclude 'CLAUDE.md'  --exclude 'package*.json' --exclude 'pnpm-lock.yaml' --exclude 'yarn.lock' --exclude 'README*' --exclude 'LICENSE*' --exclude 'FEATURES.md' --exclude '.cache/' --exclude '.vscode/' --exclude '.idea/' --exclude '*.log' --exclude '*.swp' ./ $DEPLOY_DEST",
+    "release": "npm run deploy"
+  }
+}
